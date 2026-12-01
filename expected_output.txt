@@ -1,0 +1,12 @@
+Reference results for the six basic operations
+Inputs: A = 0101 (5), B = 0011 (3)
+
+S=000  Y=1000 Carry=0   ADD
+S=001  Y=0010 Carry=0   SUB
+S=010  Y=0001 Carry=0   AND
+S=011  Y=0111 Carry=0   OR
+S=100  Y=0110 Carry=0   XOR
+S=101  Y=1010 Carry=0   NOT A
+
+The self-checking testbench also runs 11 additional corner/unused-opcode
+checks, for 17 tests total.

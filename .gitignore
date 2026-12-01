@@ -1,0 +1,7 @@
+*.vcd
+*.out
+*.vvp
+alu_sim
+.DS_Store
+Thumbs.db
+.vscode/
